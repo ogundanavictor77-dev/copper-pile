@@ -1,0 +1,10 @@
+export const GAME_NAME = "Copper Pile";
+export const TAGLINE = "Build a straight tower before the market stall opens.";
+export const PLACE = "Faculty market day · Produce stall";
+export const HOW = ["Tap the screen or press Space to drop the swinging crate.","Only the part over the crate below stays. Land it in line for a perfect drop; three perfects in a row widen the crate.","The hoist speeds up as you stack. Missing the tower completely ends the round."];
+export const SUBJECT = "Produce crates";
+export const SUBJECT_LABEL = "Stack material";
+export const GAME_ID: string = "stack-tower";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
